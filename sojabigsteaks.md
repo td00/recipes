@@ -4,6 +4,8 @@ Marinade & Zubereitung für 5kg Soja BigSteaks
 
 Perfekt für die große Grillparty!
 
+![](images/sojabigsteaks.jpg)
+
 *Hauptgericht, Vegan, Grillen**
 
 **100 Stück**
