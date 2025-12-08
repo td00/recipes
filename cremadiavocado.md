@@ -2,6 +2,8 @@
 
 Da Vapiano die Nudeln nicht mehr im Programm hat, mach ich sie mir halt selbst! :<
 
+<!-- ![](images/cremadiavocado.jpg) -->
+
 *Hauptgericht, Vegan, Italienisch, Nachkochen*
 
 **2 Portionen**
